@@ -1,127 +1,82 @@
 <!DOCTYPE html>
 <html lang="fr">
-
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cui'zine Team </title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link rel="stylesheet" href="./css/main.css">
-    <link rel="stylesheet" href="./css/bootstrap.css">
-    <link rel="stylesheet" href="./css/blog.css">
-    <script src="https://kit.fontawesome.com/8e1c62a1dd.js" crossorigin="anonymous"></script>
-
-
-</head>
-
-<body>
-
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-dark border-bottom border-light border-2">
-            <div class="container-fluid">
-                <h2>
-                    <a class="navbar-brand h2" href="#">Cuiz'ine</a>
-                </h2>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false"
-                    aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
-                    <div class="navbar-nav font-size-smaller">
-                        <a class=" nav-link active" aria-current="page" href="./index.html">Accueil</a>
-                        <a class="nav-link" href="./Team.html">Equipe</a>
-                        <a class="nav-link" href="./blog.html">Blog</a>
-                        <a class="nav-link" href="./Contact.html">Contact</a>
-                    </div>
-                </div>
-            </div>
-        </nav>
-
-        <div class="header">
-            <h1>On apprend en enseignant <br></h1>
-        </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog | Cui'zine</title>
+    <meta name="description" content="Toutes les revues de restaurants et les recettes de Cui'zine." />
+    <meta name="theme-color" content="#a50f3e" />
+    <link rel="icon" href="./img/logo_square_black.png" />
+    <link rel="preload" href="./font/courgette.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="./index.html"><img src="./img/logo_square_white.png" alt="" width="200" height="200" />Cui'zine</a>
+      <nav aria-label="Menu principal">
+        <a href="./index.html">Accueil</a>
+        <a href="./blog.html" aria-current="page">Blog</a>
+        <a href="./Team.html">Équipe</a>
+        <a href="./Contact.html">Contact</a>
+      </nav>
     </header>
 
-    <footer class="bg-dark text-center text-white ">
-
-
-        <div class="container p-4">
-            <section class="">
-                <div class="row">
-                    <div class="col-lg-6 col-md-6 mb-4 mb-md-0">
-                        <h5 class="text-uppercase">Catégories</h5>
-
-                        <ul class="list-unstyled mb-0">
-                            <li>
-                                <a href="#!" class="text-white">Revus</a>
-                            </li>
-                            <li>
-                                <a href="#!" class="text-white">Recettes</a>
-                            </li>
-                            <li>
-                                <a href="#!" class="text-white">Découverte</a>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <div class="col-lg-6 col-md-6 mb-4 mb-md-0">
-                        <h5 class="text-uppercase">Archives</h5>
-
-                        <ul class="list-unstyled mb-0">
-                            <li>
-                                <a href="#!" class="text-white">2019</a>
-                            </li>
-                            <li>
-                                <a href="#!" class="text-white">2018</a>
-                            </li>
-                            <li>
-                                <a href="#!" class="text-white">2017</a>
-                            </li>
-                        </ul>
-                    </div>
-
-
-                </div>
-            </section>
-            <div class="container p-4 pb-0">
-
-                <section class="mb-4">
-
-                    <a class="btn btn-primary btn-floating m-1" style="background-color: #3b5998;" href="#!"
-                        role="button"><i class="fab fa-facebook-f"></i></a>
-
-
-                    <a class="btn btn-primary btn-floating m-1" style="background-color: #55acee;" href="#!"
-                        role="button"><i class="fab fa-twitter"></i></a>
-
-
-                    <a class="btn btn-primary btn-floating m-1" style="background-color: #dd4b39;" href="#!"
-                        role="button"><i class="fab fa-google"></i></a>
-
-
-                    <a class="btn btn-primary btn-floating m-1" style="background-color: #ac2bac;" href="#!"
-                        role="button"><i class="fab fa-instagram"></i></a>
-
-
-                    <a class="btn btn-primary btn-floating m-1" style="background-color: #0082ca;" href="#!"
-                        role="button"><i class="fab fa-linkedin-in"></i></a>
-
-                    <a class="btn btn-primary btn-floating m-1" style="background-color: #333333;" href="#!"
-                        role="button"><i class="fab fa-github"></i></a>
-                </section>
-
-            </div>
-
-            <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
-                © 2020 Copyright:
-                <a class="text-white" href="https://mdbootstrap.com/"></a>
-            </div>
-
+    <main>
+      <section class="band">
+        <div class="band-text">
+          <h1>Le blog</h1>
+          <p>Des restaurants testés, et de quoi cuisiner chez soi.</p>
         </div>
+      </section>
 
+      <section class="wrap block" id="revues">
+        <h2>Revues</h2>
+        <div class="stories">
+          <article class="story" id="suzette">
+            <img src="./img/web/suzette.webp" alt="Une pile de pancakes sur une assiette ancienne" width="1200" height="675" />
+            <div>
+              <h3>Chez Suzette, la nouvelle crêperie qui fait parler d'elle</h3>
+              <p>La franchise « Chez Suzette », qui fait un carton chez les Bretons, ouvre son premier restaurant à Paris dans le Quartier latin. Antoine de Cui'zine a testé pour vous les saveurs sucrées et salées, au froment ou au sarrasin !</p>
+              <p class="by"><img src="./img/web/antoine.webp" alt="" width="480" height="480" loading="lazy" />Testé par Antoine</p>
+            </div>
+          </article>
+          <article class="story" id="metro">
+            <img src="./img/web/metro.webp" alt="Une tartelette aux framboises sur une ardoise" width="1200" height="675" loading="lazy" />
+            <div>
+              <h3>Le Métro dessert</h3>
+              <p>Germain est ferrovipathe (ndlr : fan de train), son fils Maxime est pâtissier. Ils ont décidé de réunir leurs deux passions dans un restaurant à la déco inspirée du métro parisien. À voir absolument, mais qu'en est-il d'y aller pour manger ? Clémentine entre en gare et nous donne son avis.</p>
+              <p class="by"><img src="./img/web/clementine.webp" alt="" width="480" height="480" loading="lazy" />Testé par Clémentine</p>
+            </div>
+          </article>
+          <article class="story" id="vitaly">
+            <img src="./img/web/vitaly.webp" alt="Une salade de farfalles au pesto et aux tomates" width="1200" height="675" loading="lazy" />
+            <div>
+              <h3>Vitaly, le végan italien</h3>
+              <p>Quand on pense italien, on pense lasagnes et jambon de Parme. Ils l'ont fait : les saveurs de l'Italie à portée des herbivores. Cette fois, c'est moi, Tony, qui vais le tester pour vous.</p>
+              <p class="by"><img src="./img/web/tony.webp" alt="" width="480" height="480" loading="lazy" />Testé par Tony</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div id="recettes">
+      <section class="recipe-strip">
+        <div class="wrap">
+          <img class="plate" src="./img/web/assiette-paella.webp" alt="Une paella aux crevettes dans sa cocotte" width="900" height="900" loading="lazy" />
+          <div>
+            <h2>La paella</h2>
+            <p class="lead">Le plat familial de l'été : 2 h de préparation, 1 h de cuisson et 14 étapes, du poulet doré au riz fondant.</p>
+            <a class="button" href="./paella.html">Voir la recette</a>
+          </div>
+        </div>
+      </section>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <p class="foot-name">Cui'zine</p>
+      <p>Station F, 5 Parvis Alan Turing, 75013 Paris</p>
+      <p><a href="./blog.html#revues">Revues</a> <a href="./blog.html#recettes">Recettes</a></p>
     </footer>
-
-</body>
+  </body>
+</html>
